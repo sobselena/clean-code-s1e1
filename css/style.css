@@ -14,6 +14,9 @@ body {
   font-family: Lato, sans-serif;
 }
 
+li {
+  list-style:none;
+}
 .header {
   width: 500px;
   margin: 0 auto;
@@ -40,26 +43,16 @@ body {
 .add-item__wrapper {
   display: flex;
 }
-ul {
-  margin:0;
-  padding: 0px;
-}
-li, h3 {
-  list-style:none;
-}
-input,button{
-  outline:none;
-}
-button {
+
+.btn {
   background: none;
   border: 0px;
   color: #888;
   font-size: 15px;
   width: 60px;
-  font-family: Lato, sans-serif;
   cursor: pointer;
 }
-button:hover {
+.btn:hover {
   color: #3a3A3a;
 }
 /* Heading */
