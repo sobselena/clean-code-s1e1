@@ -33,6 +33,7 @@ var createNewTaskElement=function(taskString){
     var deleteButton=document.createElement("button");//delete button
     var deleteButtonImg=document.createElement("img");//delete button image
 
+
     label.innerText=taskString;
     label.className='form-label';
 
@@ -48,7 +49,8 @@ var createNewTaskElement=function(taskString){
     deleteButton.className="btn btn_delete";
     deleteButtonImg.src='img/svg/remove.svg';
     deleteButton.appendChild(deleteButtonImg);
-
+    // delete button img
+    deleteButtonImg.className = 'btn__icon'
 
     //and appending.
     listItem.appendChild(checkBox);
