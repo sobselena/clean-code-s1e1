@@ -14,9 +14,6 @@ body {
   font-family: Lato, sans-serif;
 }
 
-li {
-  list-style:none;
-}
 .header {
   width: 500px;
   margin: 0 auto;
@@ -35,7 +32,7 @@ li {
   width: 500px;
   margin: 0 auto 0;
 }
-.task {
+.todo .form-input, .todo .form-label, .completed .form-input, .completed .form-label {
   width: 56%;
   display: inline-block;
   flex-grow: 1
@@ -56,8 +53,8 @@ li {
   color: #3a3A3a;
 }
 /* Heading */
-h3,
-label[for='new-task'] {
+.header-tertiary,
+.add-item__label {
   color: #333;
   font-weight: 700;
   font-size: 15px;
@@ -66,7 +63,7 @@ label[for='new-task'] {
   margin: 0;
   text-transform: uppercase;
 }
-input[type="text"] {
+.form-input {
   margin: 0;
   font-size: 18px;
   line-height: 18px;
@@ -75,20 +72,20 @@ input[type="text"] {
   border: 1px solid #dDd;
   background: #FFF;
   border-radius: 6px;
-  font-family: Lato, sans-serif;
+  font-family: inherit;
   color: #888;
 }
-input[type="text"]:focus {
+.form-input:focus {
   color: #333;
 }
 
 /* New Task */
-label[for='new-task'] {
+.add-item__label {
   display: block;
   margin: 0 0 20px;
 }
-input#new-task {
-  width: 318px;
+.add-item__input {
+  flex: 1;
 }
 
 /* Task list */
@@ -96,13 +93,10 @@ li {
   overflow: hidden;
   padding: 20px 0;
   border-bottom: 1px solid #eee;
-
+  list-style:none;
   display: flex;
   justify-content: space-between;
   align-items: center;
-}
-li > * {
-  vertical-align: middle;
 }
 
 li > input[type="checkbox"] {
@@ -114,7 +108,7 @@ li > label {
   font-size: 18px;
   width: 226px;
 }
-li >    input[type="text"] {
+li > input[type="text"] {
   width: 226px
 }
 button.btn_delete img {
@@ -127,21 +121,21 @@ button.btn_delete img:hover {
 }
 
 /* Completed */
-ul#completed__list label {
-  text-decoration: line-through
+ul.completed__list label {
+  text-decoration: line-through;
   color: #888;
 }
 
 /* Edit Task */
 ul li input[type=text] {
-  display:none
+  display:none !important;
 }
 
-ul li.todo__item_edit input[type=text] {
-  display:inline-block;
+ul li.task-list__item_edit input[type=text] {
+  display:inline-block !important;
   width:224px
 }
 
-ul li.todo__item_edit label {
-  display:none;
+ul li.task-list__item_edit label {
+  display:none !important;
 }
