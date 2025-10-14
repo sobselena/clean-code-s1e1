@@ -93,7 +93,7 @@ body {
   overflow: hidden;
   padding: 20px 0;
   border-bottom: 1px solid #eee;
-  list-style:none;
+  list-style: none;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -128,14 +128,14 @@ body {
 
 /* Edit Task */
 .task-list .form-input {
-  display:none;
+  display: none;
 }
 
 .task-list__item_edit .form-input {
   display:inline-block;
-  width:224px
+  width: 224px
 }
 
 .task-list__item_edit .form-label {
-  display:none;
+  display: none;
 }
