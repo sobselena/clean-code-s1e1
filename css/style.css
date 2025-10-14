@@ -121,7 +121,7 @@ body {
 }
 
 /* Completed */
-.completed .form-input {
+.completed .form-label {
   text-decoration: line-through;
   color: #888;
 }
